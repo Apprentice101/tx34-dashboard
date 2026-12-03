@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-25",
-  "updatedAt": "2026-11-25T13:47:09.496Z",
-  "exportedAt": "2026-11-25T13:52:25.446Z",
+  "dataAsOf": "2026-12-03",
+  "updatedAt": "2026-12-03T03:21:36.115Z",
+  "exportedAt": "2026-12-03T03:26:42.906Z",
   "districtCode": "TX-34",
   "data": {
     "DISTRICT": {
@@ -69,7 +69,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-10-28",
+        "lastVerified": "2026-12-03",
         "confidence": "high",
         "notes": "Jane Nelson resigned effective July 17, 2026; successor not yet named. Guidance for Nov 2026 general may be issued by an acting or newly appointed SOS."
       },
@@ -94,7 +94,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high"
       },
       "src-cameron-elections": {
@@ -1676,17 +1676,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-25-tx34-auto",
-      "startedAt": "2026-11-25T13:47:05.827Z",
-      "completedAt": "2026-11-25T13:47:09.496Z",
+      "id": "run-2026-12-03-tx34-auto",
+      "startedAt": "2026-12-03T03:21:34.126Z",
+      "completedAt": "2026-12-03T03:21:36.115Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 28,
+      "sourcesChecked": 14,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-25 for TX-34. Sources checked: 28. LLM verifications: 19. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-03 for TX-34. Sources checked: 14. LLM verifications: 4. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-02T13:47:09.496Z",
+    "NEXT_REFRESH_AT": "2026-12-10T03:21:36.115Z",
     "WEEKLY_REPORT": {
       "id": "wr-tx34-2026-w24",
       "periodStart": "2026-06-08",
